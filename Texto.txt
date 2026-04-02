@@ -3,3 +3,11 @@ https://github.com/Jansen-Killinger-Cara/aula-02-04-2026
 git clone https://github.com/Jansen-Killinger-Cara/aula-02-04-2026
 
 git status
+
+git add .
+
+git status
+
+git commit -m "alterando o arquivo texto
+
+git push
